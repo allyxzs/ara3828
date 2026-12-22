@@ -1,0 +1,10 @@
+name: ara3828
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Communication Wins Diary — local diary of barriers and wins in augmentative communication with a timeline (ARA 3828, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3828:
+    main: src/main.cr
